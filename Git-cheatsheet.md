@@ -1,12 +1,16 @@
 ### Clone GitHub repository to your computer
 
-`git clone https://github.com/YOUR-USER-NAME/YOUR-PROJECT.git` 
+`git clone https://github.com/YOUR-USER-NAME/YOUR-PROJECT.git`
 
-![Image showing where url is](https://help.github.com/assets/images/help/repository/clone-repo-clone-url-button.png)
+### Synch GitHub :point_right: local repository
 
-### Synch GitHub ➡ local repository
+`git fetch upstream`
 
-### Synch local repository ➡ GitHub
+`git checkout master`
+
+`git merge upstream/master`
+
+### Synch local repository :point_right: GitHub
 
 Open a terminal inside your local directory and type:
 
