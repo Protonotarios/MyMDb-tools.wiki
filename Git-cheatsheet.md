@@ -28,7 +28,7 @@
 
 ### Synch local repository :point_right: GitHub
 
-Open a terminal inside your local directory and type:
+From inside your local directory run:
 
 `git add .`
 
