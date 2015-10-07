@@ -28,7 +28,7 @@
 
 ### Synch local repository :point_right: GitHub
 
-From inside your local directory run:
+From inside your local dir run:
 
 `git add .`
 
