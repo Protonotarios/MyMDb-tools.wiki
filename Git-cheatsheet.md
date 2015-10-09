@@ -8,6 +8,8 @@
 
 `git config --global user.email "your@email"`
 
+Windows: `git init`
+
 `git remote -v`
 
 `git remote add upstream https://github.com/Protonotarios/MyMDb-tools.git`
