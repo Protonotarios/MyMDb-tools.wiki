@@ -37,3 +37,7 @@ From inside your local dir run:
 `git commit -m "summary of your commit here"`
 
 `git push origin master`
+
+### Misc
+
+`git config --list` A report of all configurations
